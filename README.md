@@ -1,1 +1,2 @@
-# dunia-ini-luas
+# dunia ini luas
+print: ("hello world")
